@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CULTURE | Baysixx</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><a href="index.html">BAYSIXX<span class="dot">.</span></a></div>
+                <ul class="nav-links">
+                    <li><a href="shop.html">The Drop</a></li>
+                    <li><a href="origin.html">Origin</a></li>
+                    <li><a href="culture.html" class="active-link">Culture</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                    <div class="mobile-toggle" onclick="toggleMobileMenu()"><i class="ph ph-list"></i></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="mobile-menu">
+        <span class="close-menu" onclick="toggleMobileMenu()"><i class="ph ph-x"></i></span>
+        <a href="shop.html">The Drop</a>
+        <a href="origin.html">Origin</a>
+        <a href="culture.html">Culture</a>
+    </div>
+
+    <div class="container">
+        <header class="page-header">
+            <h1>State of Mind</h1>
+            <p>Curated sounds and sights from the 01.</p>
+        </header>
+    </div>
+
+    <div class="marquee-container">
+        <div class="marquee">
+            YANGON STATE OF MIND /// BAYSIXX /// STREET CULTURE /// YANGON STATE OF MIND ///
+        </div>
+    </div>
+
+    <div class="container">
+        <div style="text-align: center; padding: 40px 0;">
+            <h2>LATE NIGHT DRIVES</h2>
+            <p style="color:#666; margin-bottom: 30px;">Curated by the Baysixx team.</p>
+            <div style="background:var(--card-bg); padding:30px; max-width:600px; margin:0 auto; border:1px solid var(--border-color); display:flex; align-items:center; gap:20px;">
+                <div style="width:80px; height:80px; background:var(--accent-color);"></div>
+                <div style="text-align:left;">
+                    <h4 style="color:white; font-size:1.2rem; margin:0;">YANGON HIPHOP 2024</h4>
+                    <p style="color:#888; font-size:0.9rem;">Various Artists</p>
+                </div>
+                <button style="margin-left:auto; background:var(--accent-color); border:none; width:40px; height:40px; border-radius:50%; font-weight:bold; cursor:pointer;">▶</button>
+            </div>
+        </div>
+
+        <div style="text-align:center; margin-top:80px; margin-bottom: 40px;">
+            <h2>SEEN ON THE STREETS</h2>
+            <p style="color:#888;">Tag @Baysixx.YGN to be featured.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1544652478-6653e09f9039?q=80&w=600" alt="Street">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552160753-117159d24333?q=80&w=600" alt="Street">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1616428358485-649987f9408e?q=80&w=600" alt="Street">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1512353087810-25dfcd100962?q=80&w=600" alt="Street">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container"><p>&copy; 2024 BAYSIXX Yangon.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

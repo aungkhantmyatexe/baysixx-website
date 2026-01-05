@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHECKOUT | Baysixx</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><a href="index.html">BAYSIXX<span class="dot">.</span></a></div>
+                <div style="color: #666; font-size: 0.9rem; font-family: var(--font-heading); letter-spacing: 1px;">SECURE CHECKOUT</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="checkout-grid">
+            
+            <div class="shipping-info">
+                <h3 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 30px;">1. Shipping Details</h3>
+                <form id="checkout-form" onsubmit="event.preventDefault(); handleCheckout();">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="e.g., Aung Kyaw" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="09xxxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label>City / Township</label>
+                        <select required>
+                            <option value="Yangon">Yangon</option>
+                            <option value="Mandalay">Mandalay</option>
+                            <option value="Naypyidaw">Naypyidaw</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Full Address</label>
+                        <textarea rows="3" placeholder="Street, Ward, Building No." required></textarea>
+                    </div>
+                </form>
+            </div>
+
+            <div class="payment-section">
+                <h3 style="font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 30px;">2. Payment (MMQR)</h3>
+                
+                <div class="payment-box">
+                    <p style="color:#aaa; font-size:0.9rem;">Scan with KBZPay or WavePay</p>
+                    <div class="qr-code">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=BAYSIXX_YANGON_PAYMENT" alt="Payment QR">
+                    </div>
+                    <div style="margin: 30px 0;">
+                        <span style="display:block; color:#888; font-size:0.8rem; letter-spacing:1px;">TOTAL TO PAY</span>
+                        <span style="font-size: 2.5rem; font-weight: bold; color:var(--accent-color); font-family:var(--font-heading);" id="checkout-total">0 MMK</span>
+                    </div>
+                    <div class="form-group" style="text-align: left;">
+                        <label>Transaction ID (Last 6 Digits)</label>
+                        <input type="text" id="trx-id" placeholder="e.g., 284910" required maxlength="20" style="text-align:center; font-weight:bold; letter-spacing:2px;">
+                    </div>
+                    <button type="submit" form="checkout-form" class="btn primary-btn" style="width: 100%;">Verify & Place Order</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="container"><p>&copy; 2024 BAYSIXX Yangon.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function handleCheckout() {
+            const trx = document.getElementById('trx-id').value;
+            if(trx.length < 5) {
+                alert("Please enter a valid Transaction ID from your banking app.");
+                return;
+            }
+            // In a real app, this sends data to your backend
+            alert("Order Successful! We will verify transaction ID: " + trx + " and contact you shortly.");
+            localStorage.removeItem('baysixx_cart');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

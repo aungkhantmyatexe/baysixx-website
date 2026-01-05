@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE DROP | Baysixx</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><a href="index.html">BAYSIXX<span class="dot">.</span></a></div>
+                <ul class="nav-links">
+                    <li><a href="shop.html" class="active-link">The Drop</a></li>
+                    <li><a href="origin.html">Origin</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                    <div class="mobile-toggle" onclick="toggleMobileMenu()"><i class="ph ph-list"></i></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <span class="close-menu" onclick="toggleMobileMenu()"><i class="ph ph-x"></i></span>
+        <a href="shop.html">The Drop</a>
+        <a href="origin.html">Origin</a>
+        <a href="culture.html">Culture</a>
+    </div>
+
+    <div class="container">
+        <header class="page-header">
+            <h1>Collection 01</h1>
+            <p>Raw basics tailored for the Yangon climate. Limited run.</p>
+        </header>
+
+        <div class="filter-bar">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Tees</button>
+            <button class="filter-btn">Bottoms</button>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600" alt="Tee"></div>
+                <div class="product-info">
+                    <h4>Yangon Core Tee</h4>
+                    <span class="price">35,000 MMK</span>
+                    <button class="add-btn" onclick="addToCart('Yangon Core Tee', 35000)">Add to Stash</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1517445312882-5633a647d73b?q=80&w=600" alt="Cargo"></div>
+                <div class="product-info">
+                    <h4>Utility Cargo V2</h4>
+                    <span class="price">55,000 MMK</span>
+                    <button class="add-btn" onclick="addToCart('Utility Cargo V2', 55000)">Add to Stash</button>
+                </div>
+            </div>
+            <div class="product-card sold-out">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=600" alt="Hoodie">
+                </div>
+                <div class="product-info">
+                    <h4>Monsoon Hoodie</h4>
+                    <span class="price">65,000 MMK</span>
+                    <button class="add-btn">Out of Stock</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1589831377283-33cb1cc6bd5d?q=80&w=600" alt="Cap"></div>
+                <div class="product-info">
+                    <h4>Baysixx Dad Cap</h4>
+                    <span class="price">25,000 MMK</span>
+                    <button class="add-btn" onclick="addToCart('Baysixx Dad Cap', 25000)">Add to Stash</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container"><p>&copy; 2024 BAYSIXX Yangon.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

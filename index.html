@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAYSIXX | Yangon Streetwear</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><a href="index.html">BAYSIXX<span class="dot">.</span></a></div>
+                <ul class="nav-links">
+                    <li><a href="shop.html">The Drop</a></li>
+                    <li><a href="origin.html">Origin</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                    <div class="mobile-toggle" onclick="toggleMobileMenu()"><i class="ph ph-list"></i></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <span class="close-menu" onclick="toggleMobileMenu()"><i class="ph ph-x"></i></span>
+        <a href="shop.html">The Drop</a>
+        <a href="origin.html">Origin</a>
+        <a href="culture.html">Culture</a>
+    </div>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-tag">EST. YANGON</div>
+            <h1>Concrete <br><span class="highlight">Gold.</span></h1>
+            <p>The uniform for the chaotic creative.</p>
+            <a href="shop.html" class="btn primary-btn">Shop Collection 01</a>
+        </div>
+    </header>
+
+    <div class="container" style="padding-top: 100px; padding-bottom: 80px;">
+        <div class="page-header" style="padding-top: 0; padding-bottom: 40px; border: none;">
+            <h3>LATEST DROPS</h3>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600" alt="Tee"></div>
+                <div class="product-info">
+                    <h4>Yangon Core Tee</h4>
+                    <span class="price">35,000 MMK</span>
+                    <button class="add-btn" onclick="addToCart('Yangon Core Tee', 35000)">Add to Stash</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img"><img src="https://images.unsplash.com/photo-1517445312882-5633a647d73b?q=80&w=600" alt="Cargo"></div>
+                <div class="product-info">
+                    <h4>Utility Cargo V2</h4>
+                    <span class="price">55,000 MMK</span>
+                    <button class="add-btn" onclick="addToCart('Utility Cargo V2', 55000)">Add to Stash</button>
+                </div>
+            </div>
+            <div class="product-card sold-out">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=600" alt="Hoodie">
+                </div>
+                <div class="product-info">
+                    <h4>Monsoon Hoodie</h4>
+                    <span class="price">65,000 MMK</span>
+                    <button class="add-btn">Out of Stock</button>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center;">
+            <a href="shop.html" class="btn secondary-btn">View All Products &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>BAYSIXX.</h5>
+                    <p>Yangon, Myanmar.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>SHOP</h5>
+                    <a href="shop.html">Tees</a>
+                    <a href="shop.html">Bottoms</a>
+                </div>
+                <div class="footer-col">
+                    <h5>SUPPORT</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Size Guide</a>
+                </div>
+            </div>
+            <p>&copy; 2024 Baysixx. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

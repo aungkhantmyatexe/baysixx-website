@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORIGIN | Baysixx</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo"><a href="index.html">BAYSIXX<span class="dot">.</span></a></div>
+                <ul class="nav-links">
+                    <li><a href="shop.html">The Drop</a></li>
+                    <li><a href="origin.html" class="active-link">Origin</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="cart.html" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                    <div class="mobile-toggle" onclick="toggleMobileMenu()"><i class="ph ph-list"></i></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="mobile-menu">
+        <span class="close-menu" onclick="toggleMobileMenu()"><i class="ph ph-x"></i></span>
+        <a href="shop.html">The Drop</a>
+        <a href="origin.html">Origin</a>
+        <a href="culture.html">Culture</a>
+    </div>
+
+    <div class="container">
+        <header class="page-header">
+            <h1>From The Concrete</h1>
+            <p>The story of Yangon's new uniform.</p>
+        </header>
+
+        <div class="origin-grid">
+            <div class="text-block">
+                <h2>01. THE PHILOSOPHY</h2>
+                <p>Baysixx was born out of frustration. We looked around Yangon and saw two things: fast fashion that falls apart in the humidity, or luxury brands that don't speak to our reality.</p>
+                <p>We wanted to build the <span style="color:var(--accent-color)">Uniform for the Creative Class</span>. The photographers, the skaters, the coders, and the artists making waves in Myanmar.</p>
+            </div>
+            <div class="image-block">
+                <img src="https://images.unsplash.com/photo-1572508589584-94d778209083?q=80&w=800" alt="Yangon Streets">
+            </div>
+        </div>
+
+        <div class="origin-grid reverse" style="border:none;">
+            <div class="text-block">
+                <h2>02. THE PROCESS</h2>
+                <p>Every piece is tested in the streets. We use heavyweight cottons that breathe but hold their shape. We focus on the "Basics" because that's the foundation of every great outfit.</p>
+                <p>If you can't wear it to a tea shop in the morning and a club at night, it's not Baysixx.</p>
+            </div>
+            <div class="image-block">
+                <img src="https://images.unsplash.com/photo-1620799140408-ed5341cd2431?q=80&w=800" alt="Fabric Detail">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container"><p>&copy; 2024 BAYSIXX Yangon.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
